@@ -6,7 +6,7 @@
         {
             Console.WriteLine("Account Management System");
 
-            string usn = "user";
+            string usn = "username1234";
             string pw = "user123";
 
             Console.WriteLine("Enter Username: ");
